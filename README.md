@@ -1,6 +1,6 @@
 # CarPal
 
-CarPal is a peer‑to‑peer rideshare platform built specifically for high school students. Drivers can earn money by giving fellow students a ride to school, and passengers can easily find and book safe, vetted rides. CarPal uses a lightweight Node.js/Express backend with CSV storage and a responsive Tailwind CSS front end.
+CarPal was a ride-share web app I co-founded for high school students. From August 2022 to January 2025 it completed 250+ trips for 20+ riders, cutting commute times by 27% and saving each rider about $470 a year. It runs on Node.js and Express with CSV storage, and the pages use Tailwind CSS.
 
 ---
 
